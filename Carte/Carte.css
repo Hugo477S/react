@@ -1,0 +1,21 @@
+/*
+ * Carte css File
+*/
+
+.Carte {
+    /* propertys here */
+
+}
+
+.carte {
+    width: 30%;
+} 
+
+.carte > div {
+    padding: 1.2em;
+}
+
+.carte img {
+    width: 100%;
+
+}

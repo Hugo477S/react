@@ -1,0 +1,17 @@
+/*
+ * Categorie css File
+*/
+
+.Categorie {
+    /* propertys here */
+}
+
+.categories .category {
+    background-color: rgba(0, 0, 0, 0.514);
+}
+
+.categories li {
+    padding-bottom: 0.6em;
+    width: fit-content;
+}
+

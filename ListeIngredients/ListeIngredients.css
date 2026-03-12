@@ -1,0 +1,13 @@
+/*
+ * ListeIngredients css File
+*/
+
+.ListeIngredients {
+    /* propertys here */
+}
+
+.alim {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}

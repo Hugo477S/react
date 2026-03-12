@@ -1,0 +1,13 @@
+/*
+ * ChoixIngredients css File
+*/
+
+.ChoixIngredients {
+    /* propertys here */
+}
+
+.choixIngredients {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
